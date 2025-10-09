@@ -14,11 +14,11 @@
 
 | Generative AI & NLP                                                                                                                              | Cloud & MLOps                                                                                                                                           | Data & Analytics                                                                                                                                   |
 | :----------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 🔹 **Image Generation:** Stable Diffusion, Flux                                                                                                  | 🔹 **Cloud Platforms:** **GCP (Expert)**, AWS, Azure                                                                                                      | 🔹 **Big Data:** PySpark, BigQuery, Snowflake                                                                                                      |
-| 🔹 **LLM Application Dev:** LangChain, RAG                                                                                                       | 🔹 **Containerization:** Docker, Kubernetes                                                                                                             | 🔹 **Vector DBs:** Milvus                                                                                                                          |
-| 🔹 **Model Fine-Tuning:** Hugging Face, PyTorch                                                                                                   | 🔹 **Monitoring & Ops:** **LangSmith**, **LangFuse**, MLFlow                                                                                              | 🔹 **Relational DBs:** MySQL, MS-SQL                                                                                                               |
-| 🔹 **NLP Pipelines:** Transformers (BERT, T5), spaCy                                                                                              | 🔹 **CI/CD & Version Control:** Git, GitHub, Bitbucket                                                                                                   | 🔹 **Data Manipulation:** Pandas, NumPy                                                                                                            |
-| 🔹 **Prompt Engineering** & Optimization                                                                                                         | 🔹 **Task Queues:** Celery, Redis                                                                                                                         | 🔹 **Visualization:** Tableau, Seaborn                                                                                                             |
+| 🔹 **Image Generation:** Stable Diffusion, Flux                                                                                                  | 🔹 **Cloud Platforms:** **GCP**, AWS                                                                                                    | 🔹 **Data Analytics:** Pandas, NumPy, Tableau, Seaborn, Matplotlib                                                                                                 |
+| 🔹 **Text Generation:** BERT, T5, GPTs, Gemini                                                                                                  | 🔹 **Containerization:** Docker, Kubernetes                                                                                                             | 🔹**Databases:** SQL, Snowflake, MongoDB, BigQuery, PySpark                                                                                                                            |
+| 🔹 **Model Fine-Tuning:** Hugging Face, PyTorch                                                                                                   | 🔹 **MLOps:** LangChain, LangSmith, LangFuse, MLFlow                                                                                              | 🔹 **Vector DBs:** Milvus                                                                                                          |
+| 🔹**Retrieval Augmented Generation**, **Agentic AI**                                                                                    | 🔹 **CI/CD & Version Control:** Git, GitHub Actions, Bitbucket                                                                                                   | 🔹 **Graph Databases:**                                                                                                    |
+|                                                                                                          |                                                                                                                                                                                                                                |
 
 ---
 
@@ -29,9 +29,9 @@
     This is the most critical part for making your portfolio "eye-catching".
 -->
 
-### 1. Creative Advertisement for On-Brand Image Generation
+### 1. Advertisement Image Generation
 
-Engineered a system to generate custom, on-brand visual content. This solution fine-tunes diffusion models on proprietary brand assets and generated brand advertisements.
+Engineered a system to generate custom, on-brand visual content. In this project, image generation models were fine-tuned on proprietary brand images to generate advertisements.
 
 **Business Impact:**
 *   **Accelerated Content Creation:** Reduced image creation time from hours to minutes.
@@ -40,29 +40,43 @@ Engineered a system to generate custom, on-brand visual content. This solution f
 
 **Technologies:** `Stable Diffusion`, `Flux`, `ComfyUI`, `ControlNet`, `IPAdapter`, `SAM`, `PyTorch`
 
-<a href="https://amazon.co.jp/dp/B0F4KCQ8NV">🔗 Project in Production</a>
+<a href="https://amazon.co.jp/dp/B0F4KCQ8NV">🔗Project in Production</a>
 
 ---
 
-### 2. Intelligent Multimedia Analysis Engine
-This project introduces an end-to-end pipeline that orchestrates multiple AI models to analyze and understand multimedia content. By seamlessly integrating video, audio, image, and text data streams, the system leverages a multimodal Large Language Model (LLM) to perform complex tasks like automated summarization, cross-modal question answering, and intelligent content tagging. The result is a powerful tool that transforms unstructured media into structured, actionable insights.
+### 2. Object Detection and Annotation Application
+Developed an application to detect fish in images and generate COCO-format annotations using a pre-trained PyTorch model.
+
+**Key Feature:**
+* **Object Detection:** Implemented fish detection from image URLs using a PyTorch-based object detection model
+* **Object Annotation:** Generated COCO-compliant annotations
+* **API Integration:** Built a RESTful API with health check endpoints
+* **Containerization:** Containerized the application with Docker for consistent deployment across environments
+* **Deployment:** Integrated GitHub Actions with a self-hosted (local) runner for automated CI/CD workflows
+* **Testing:** Added automated testing to ensure reliability and maintainable codebase
+
+**Technologies:** `Python`, `PyTorch`, `FastAPI`, `Docker`, `Github Actions`, `OpenCV`
+
+[🔗Link to Repo](https://github.com/buzzbing/batch-image-labeling)
+
+### 3. Multimedia Analysis Engine
+In this project, an end-to-end pipeline that orchestrates multiple AI models to analyze and understand multimedia content was built. Here, data in multiple formats text, images, videos and audios were transformed into texts to identify media sentiment and obtain insights. 
 
 
 **Key Features:**
-* **Automated Summarization:** Generates coherent summaries based on both visual events and spoken dialogue.
+* **Automated Summarization:** Generates coherent text description based on both visual events and spoken dialogue.
 * **Content & Sentiment Analysis:** Identifies key objects, people, topics, and overall sentiment.
 
-
-**Technologies:** `Python`, `PyTorch`, `FFmpeg`, `OpenAI GPT-4o`, `Whisper`, `CLIP`
+**Technologies:** `Python`, `PyTorch`, `Intern-VL2`, `MPLUG-Owl`, `FFmpeg`, `OpenAI GPT-4o`, `Whisper`, `CLIP`
 
 ---
 
-### 3. RAG for Intelligent Review Analysis
+### 4. RAG for Review Analysis
 
-To solve the challenge of information retrieval from massive document stores, I built a scalable RAG pipeline. The system embeds bulk data into a high-dimensional space using transformer models and stores it in **Milvus**, a high-performance vector database. This allows for lightning-fast semantic search and enables LLMs to generate accurate, context-aware answers based on proprietary information.
+In this project, multilingual product reviews were embedded and stored in vector database **Milvus** with sentiment attached as metadata to retrieve positive and negative customer feedbacks on prodcuts. The system performed semantic search and enabled LLMs to generate accurate, context-aware answers based on proprietary information.
 
 **Technologies Used:**
-- `LangChain`, `Hugging Face Transformers`, `Milvus`, `PyTorch`, `FastAPI`, `Docker`,
+- `LangChain`, `GPT-4`, `intfloat/multilingual-e5-large`, `Milvus`, `PyTorch`, `FastAPI`, `Docker`
 
 
 ---
