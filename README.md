@@ -40,11 +40,26 @@ Engineered a system to generate custom, on-brand visual content. In this project
 
 **Technologies:** `Stable Diffusion`, `Flux`, `ComfyUI`, `ControlNet`, `IPAdapter`, `SAM`, `PyTorch`
 
-<a href="https://amazon.co.jp/dp/B0F4KCQ8NV">🔗Project in Production</a>
+🔗<a href="https://amazon.co.jp/dp/B0F4KCQ8NV">Project in Production</a>
 
 ---
 
-### 2. Object Detection and Annotation Application
+### 2. Article Generation Agent with Gemini and Google as Search Tool
+Developed an article generation agent with Google Search Engine as search tool and Gemini-2.5-flash as LLM model.
+
+**Key Features:**
+* **Plan Generation:** LLM generates a plan for the article.
+* **Search Tool:** Search tool crawls through the web to scrape relevant information.
+* **Generation:** Based on the information retrieved, an article is generated.
+* **Evaluation:** An LLM-based evaluation is carried out to pinpoint the shortcomings of the article and regeneration is carried out.
+  
+**Technologies:** `LangGraph`, `Python`
+
+🔗[Link to Repo](https://github.com/buzzbing/langgraph-essay-agent)
+
+---
+
+### 3. Object Detection and Annotation Application
 Developed an application to detect fish in images and generate COCO-format annotations using a pre-trained PyTorch model.
 
 **Key Feature:**
@@ -57,9 +72,11 @@ Developed an application to detect fish in images and generate COCO-format annot
 
 **Technologies:** `Python`, `PyTorch`, `FastAPI`, `Docker`, `Github Actions`, `OpenCV`
 
-[🔗Link to Repo](https://github.com/buzzbing/batch-image-labeling)
+🔗[Link to Repo](https://github.com/buzzbing/batch-image-labeling)
 
-### 3. Multimedia Analysis Engine
+---
+
+### 4. Multimedia Analysis Engine
 In this project, an end-to-end pipeline that orchestrates multiple AI models to analyze and understand multimedia content was built. Here, data in multiple formats text, images, videos and audios were transformed into texts to identify media sentiment and obtain insights. 
 
 
@@ -71,7 +88,7 @@ In this project, an end-to-end pipeline that orchestrates multiple AI models to 
 
 ---
 
-### 4. RAG for Review Analysis
+### 5. RAG for Review Analysis
 
 In this project, multilingual product reviews were embedded and stored in vector database **Milvus** with sentiment attached as metadata to retrieve positive and negative customer feedbacks on prodcuts. The system performed semantic search and enabled LLMs to generate accurate, context-aware answers based on proprietary information.
 
