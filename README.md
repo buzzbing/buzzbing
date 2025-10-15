@@ -40,7 +40,7 @@ Engineered a system to generate custom, on-brand visual content. In this project
 
 **Technologies:** `Stable Diffusion`, `Flux`, `ComfyUI`, `ControlNet`, `IPAdapter`, `SAM`, `PyTorch`
 
-🔗<a href="https://amazon.co.jp/dp/B0F4KCQ8NV">Project in Production</a>
+🔗[Link to Repo](https://github.com/buzzbing/comfyui-workflows)
 
 ---
 
