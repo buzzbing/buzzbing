@@ -1,33 +1,7 @@
-# Hi there, I'm Namrata
+# Hi there
 
-<p align="left">
-  <a href="https://linkedin.com/in/dnamrata999"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-   
-  <a href="mailto:dnamrata.2016@gmail.com"><img src="https://img.shields.io/badge/Get%20in%20Touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+##  Projects  
 
-
-<p> Machine Learning Engineer building AI solutions</p>
-----
-
-##  My Tech Stack
-
-| Generative AI & NLP                                                                                                                              | Cloud & MLOps                                                                                                                                           | Data & Analytics                                                                                                                                   |
-| :----------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 🔹 **Image Generation:** Stable Diffusion, Flux                                                                                                  | 🔹 **Cloud Platforms:** **GCP**, AWS                                                                                                    | 🔹 **Data Analytics:** Pandas, NumPy, Tableau, Seaborn, Matplotlib                                                                                                 |
-| 🔹 **Text Generation:** BERT, T5, GPTs, Gemini                                                                                                  | 🔹 **Containerization:** Docker, Kubernetes                                                                                                             | 🔹**Databases:** SQL, Snowflake, MongoDB, BigQuery, PySpark                                                                                                                            |
-| 🔹 **Model Fine-Tuning:** Hugging Face, PyTorch                                                                                                   | 🔹 **MLOps:** LangChain, LangSmith, LangFuse, MLFlow                                                                                              | 🔹 **Vector DBs:** Milvus                                                                                                          |
-| 🔹**Retrieval Augmented Generation**, **Agentic AI**                                                                                    | 🔹 **CI/CD & Version Control:** Git, GitHub Actions, Bitbucket                                                                                                   | 🔹 **Graph Databases:**                                                                                                    |
-|                                                                                                          |                                                                                                                                                                                                                                |
-
----
-
-## My Projects  
-
-<!-- 
-    TIP: Replace the placeholder images with high-quality GIFs or screenshots of your work.
-    This is the most critical part for making your portfolio "eye-catching".
--->
 
 ### 1. Advertisement Image Generation
 
@@ -96,21 +70,3 @@ In this project, multilingual product reviews were embedded and stored in vector
 - `LangChain`, `GPT-4`, `intfloat/multilingual-e5-large`, `Milvus`, `PyTorch`, `FastAPI`, `Docker`
 
 
----
-
-## Let's Connect
-
-I am actively seeking new opportunities and am always open to discussing how my skills can benefit your team.
-
-<p align="center">
-  <a href="[https://linkedin.com/in/dnamrata999]"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-   
-  <a href="mailto:dnamrata.2016@gmail.com"><img src="https://img.shields.io/badge/Email%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
-
-<!-- GitHub Stats are great for a quick technical overview -->
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=buzzbing&show_icons=true&theme=tokyonight&rank_icon=github" alt="github stats" />
-   
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=buzzbing&layout=compact&theme=tokyonight" alt="top-langs" />
-</p>
